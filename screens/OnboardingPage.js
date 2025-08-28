@@ -28,7 +28,6 @@ const OnboardingPage = ({ title, description, backgroundColor,animationSource, i
         source={animationSource}
         autoPlay
         loop
-         // This fixes "first frame only" on some Androids inside PagerView
         renderMode='SOFTWARE'
         enableMergePathsAndroidForKitKatAndAbove
         style={{ width: width * 0.8, height: width * 0.8 }}
